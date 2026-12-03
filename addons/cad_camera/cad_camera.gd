@@ -37,3 +37,9 @@ func _input(event: InputEvent) -> void:
 
 func _on_zoom_changed() -> void:
 	get_tree().call_group(&"upadate_on_viewport_zoom", &"_on_viewport_zoom_changed")
+
+
+func get_world_mouse_position() -> Vector2:
+	if not is_instance_valid(viewport):
+		return Vector2.ZERO
+	return viewport.get_canvas_transform().affine_inverse() * viewport.get_mouse_position()
