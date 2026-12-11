@@ -12,7 +12,7 @@ alignment = 1
 script = ExtResource("1_cccuy")
 
 [node name="Control" type="Control" parent="." unique_id=623641485]
-custom_minimum_size = Vector2(32, 32)
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 size_flags_horizontal = 4
 
@@ -24,21 +24,21 @@ layout_mode = 2
 alignment = 1
 
 [node name="Control" type="Control" parent="HBoxContainer" unique_id=268743875]
-custom_minimum_size = Vector2(32, 32)
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
 [node name="TouchScreenButton" type="TouchScreenButton" parent="HBoxContainer/Control" unique_id=291757224 groups=["touch_wasd_buttons"]]
 action = "ui_left"
 
 [node name="Control2" type="Control" parent="HBoxContainer" unique_id=1283223570]
-custom_minimum_size = Vector2(32, 32)
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
 [node name="TouchScreenButton" type="TouchScreenButton" parent="HBoxContainer/Control2" unique_id=448369907 groups=["touch_wasd_buttons"]]
 action = "ui_down"
 
 [node name="Control3" type="Control" parent="HBoxContainer" unique_id=993760316]
-custom_minimum_size = Vector2(32, 32)
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 
 [node name="TouchScreenButton" type="TouchScreenButton" parent="HBoxContainer/Control3" unique_id=756292796 groups=["touch_wasd_buttons"]]
